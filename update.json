@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "app": {
+    "version": "0.9.0.1",
+    "url": "https://raw.githubusercontent.com/sotos4580/pocketui-brick-releases/main/app/pocket-ui-brick-0.9.0.1.tar.gz",
+    "sha256": "043b8ae90c0d8fb71b3919f72ebfea9f2d920d58181cc3596e33ae49181e2e7f",
+    "size": 28073092,
+    "notes": "Updates over Wi-Fi from Evan's releases."
+  },
+  "os": null
+}
