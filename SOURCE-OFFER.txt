@@ -1,4 +1,4 @@
-pocket-ui 0.9.0.2 (pocketui-brick) is free software under the GNU General Public License, version 2 or later (LICENSE in
+pocket-ui 0.9.0.3 (pocketui-brick) is free software under the GNU General Public License, version 2 or later (LICENSE in
 licences/pocket-ui). It is pocket-ui 0.9.0 with changes by Evan: netplay, Game Boy and Game Boy Advance link play.
 The emulators' source is in pocket-ui/sources on the card; the link-play changes to gpSP and Gambatte are in
 pocket-ui/sources/cores/patches.
@@ -7,6 +7,6 @@ Screen Share's program, bin/pocket-cast, is a separate program under the GNU Gen
 (licences/pocket-cast/NOTICE.md): a Rust port of open-airplay (GPL-3.0) and doubletake (LGPL-3.0-or-later). The offer
 below covers its source too.
 
-Written offer, valid for three years from the date of this release (2026-12-11): Evan will give anyone the complete
-corresponding source code of this pocket-ui 0.9.0.2, for no more than the cost of making and sending a copy.
+Written offer, valid for three years from the date of this release (2026-12-13): Evan will give anyone the complete
+corresponding source code of this pocket-ui 0.9.0.3, for no more than the cost of making and sending a copy.
 Ask Evan for it, or open an issue at https://github.com/sotos4580/pocketui-brick-releases/issues.

@@ -1,11 +1,11 @@
 {
   "format": 1,
   "app": {
-    "version": "0.9.0.2",
-    "url": "https://raw.githubusercontent.com/sotos4580/pocketui-brick-releases/main/app/pocket-ui-brick-0.9.0.2.tar.gz",
-    "sha256": "5963a2c47b8268dc7286f05a9bdba73cf3351950085e398856255d18835dda53",
-    "size": 28876378,
-    "notes": "Screen Share: show the Brick on an Apple TV, with sound (Settings › Connections › Screen Share, or Quick Settings). Netplay in Quick Settings. Better game names: Pokemon Yellow and others in the wrong folder now get their art, and names with underscores read properly."
+    "version": "0.9.0.3",
+    "url": "https://raw.githubusercontent.com/sotos4580/pocketui-brick-releases/main/app/pocket-ui-brick-0.9.0.3.tar.gz",
+    "sha256": "d9918fd5c1a63f910f02c6de31abff4687540e6d0f1b250f1a757ee5ef164a92",
+    "size": 28968284,
+    "notes": "Phone controller: play with a phone as a gamepad by scanning a code (Settings › Controls). Minecraft support for native ports."
   },
   "os": null
 }
